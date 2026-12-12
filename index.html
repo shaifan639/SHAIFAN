@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          var src = event.filename || '';
+          var stack = (event.error && event.error.stack) || '';
+          if (
+            src.indexOf('chrome-extension://') === 0 ||
+            src.indexOf('moz-extension://') === 0 ||
+            stack.indexOf('chrome-extension://') !== -1
+          ) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true
+      );
+    </script>
+    <title>Shaifan Ahmed — Social Media Content Creator &amp; Digital Growth</title>
+    <meta
+      name="description"
+      content="Interactive 3D digital portfolio for Shaifan Ahmed — Social Media Content Creator (12,000+ Organic YouTube Subscribers), Video Scripting & Editing, AI Content Strategy, plus Meta & Google Ads and Vibe-Coded Websites."
+    />
+    <meta property="og:title" content="Shaifan Ahmed — Social Media Content Creator & Digital Growth" />
+    <meta
+      property="og:description"
+      content="Explore Shaifan Ahmed's interactive 3D portfolio: 12,000+ organic YouTube subscribers, high-retention social content & video editing, WhatsApp marketing, Meta & Google Ads, and Vibe-Coded web apps."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/aistudio/Studio_Passport_Portrait_of_a_Young_Man_785f3c9b.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#06080D] text-[#F1F5F9] antialiased selection:bg-[#2563EB] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
